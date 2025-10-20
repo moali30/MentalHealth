@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<!-- saved from url=(0042)file:///C:/Users/mm/Documents/new%203.html -->
+<html lang="ar" dir="rtl"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أداة تحسين المفردات</title>
+    <script src="./أداة تحسين المفردات_files/saved_resource"></script>
+    <style>
+        /* Custom font and base styles */
+        body {
+            font-family: 'Inter', 'Cairo', sans-serif;
+            background-color: #f8fafc;
+        }
+        /* Custom styles for highlighted words */
+        .highlight {
+            color: #9333ea; /* Purple-600 */
+            font-style: italic;
+            font-weight: 600;
+            background-color: #f3e8ff; /* Purple-100 */
+            padding: 2px 4px;
+            border-radius: 4px;
+        }
+        /* Simple loading spinner animation */
+        .loader {
+            width: 48px;
+            height: 48px;
+            border: 5px solid #FFF;
+            border-bottom-color: #6d28d9; /* Violet-700 */
+            border-radius: 50%;
+            display: inline-block;
+            box-sizing: border-box;
+            animation: rotation 1s linear infinite;
+        }
+        @keyframes rotation {
+            0% {
+                transform: rotate(0deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+        /* Notification style */
+        .notification {
+            transition: opacity 0.5s, transform 0.5s;
+            transform: translateY(20px);
+            opacity: 0;
+        }
+        .notification.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    </style>
+    <!-- Google Fonts for better typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./أداة تحسين المفردات_files/css2" rel="stylesheet">
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width: 640px){.container{max-width:640px}}@media (min-width: 768px){.container{max-width:768px}}@media (min-width: 1024px){.container{max-width:1024px}}@media (min-width: 1280px){.container{max-width:1280px}}@media (min-width: 1536px){.container{max-width:1536px}}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-4{margin-bottom:1rem}.mb-8{margin-bottom:2rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.mt-8{margin-top:2rem}.block{display:block}.hidden{display:none}.w-full{width:100%}.max-w-4xl{max-width:56rem}.max-w-none{max-width:none}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.rounded-2xl{border-radius:1rem}.rounded-lg{border-radius:0.5rem}.border{border-width:1px}.border-b-2{border-bottom-width:2px}.border-gray-200{--tw-border-opacity:1;border-color:rgb(229 231 235 / var(--tw-border-opacity, 1))}.border-gray-300{--tw-border-opacity:1;border-color:rgb(209 213 219 / var(--tw-border-opacity, 1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-violet-600{--tw-bg-opacity:1;background-color:rgb(124 58 237 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-4{padding-left:1rem;padding-right:1rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.pb-2{padding-bottom:0.5rem}.pt-4{padding-top:1rem}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.leading-relaxed{line-height:1.625}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.text-green-600{--tw-text-opacity:1;color:rgb(22 163 74 / var(--tw-text-opacity, 1))}.text-violet-700{--tw-text-opacity:1;color:rgb(109 40 217 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:bg-violet-700:hover{--tw-bg-opacity:1;background-color:rgb(109 40 217 / var(--tw-bg-opacity, 1))}.focus\:border-violet-500:focus{--tw-border-opacity:1;border-color:rgb(139 92 246 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-4:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-violet-300:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(196 181 253 / var(--tw-ring-opacity, 1))}.focus\:ring-violet-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(139 92 246 / var(--tw-ring-opacity, 1))}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@media (min-width: 768px){.md\:p-8{padding:2rem}}</style></head>
+<body class="bg-gray-50 text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8 max-w-4xl">
+        <!-- Header -->
+        <header class="text-center mb-8">
+            <h1 class="text-4xl font-bold text-violet-700">أداة تحسين المفردات الأكاديمية</h1>
+            <p class="text-gray-600 mt-2">أدخل النص الخاص بك، وسيقوم الذكاء الاصطناعي باقتراح مرادفات أكثر بلاغة ودقة.</p>
+        </header>
+
+        <main class="bg-white p-6 rounded-2xl shadow-lg space-y-6">
+            <!-- API Key Input -->
+            <div>
+                <label for="apiKey" class="block text-sm font-medium text-gray-700 mb-1">مفتاح Gemini API</label>
+                <input type="password" id="apiKey" name="apiKey" class="w-full p-3 border border-gray-300 rounded-lg shadow-sm focus:ring-2 focus:ring-violet-500 focus:border-violet-500 transition" placeholder="أدخل مفتاح API الخاص بك هنا">
+                <div id="notification" class="notification font-semibold mt-2 text-sm text-green-600">تم تحميل مفتاح API المحفوظ بنجاح.</div>
+            </div>
+
+            <!-- Text Input -->
+            <div>
+                <label for="inputText" class="block text-sm font-medium text-gray-700 mb-1">النص الأصلي</label>
+                <textarea id="inputText" rows="10" class="w-full p-3 border border-gray-300 rounded-lg shadow-sm focus:ring-2 focus:ring-violet-500 focus:border-violet-500 transition" placeholder="الصق النص الذي ترغب في تحسينه هنا..."></textarea>
+            </div>
+
+            <!-- Action Button -->
+            <button id="enhanceButton" class="w-full bg-violet-600 text-white font-bold py-3 px-4 rounded-lg hover:bg-violet-700 focus:outline-none focus:ring-4 focus:ring-violet-300 transition-transform transform hover:scale-105 active:scale-95 shadow-md">
+                تحسين النص
+            </button>
+
+            <!-- Results Area -->
+            <div id="results-container" class="pt-4">
+                <h2 class="text-2xl font-bold text-gray-800 border-b-2 border-gray-200 pb-2 mb-4">النص المُحسَّن</h2>
+                <div id="loader" class="text-center p-8 hidden">
+                    <div class="loader mx-auto"></div>
+                    <p class="mt-4 text-gray-600">جاري التحليل والتحسين...</p>
+                </div>
+                <div id="output" class="prose max-w-none text-lg leading-relaxed text-gray-700 bg-gray-50 p-4 rounded-lg">
+                    <p class="text-gray-500">ستظهر النتائج هنا بعد تشغيل الأداة.</p>
+                </div>
+            </div>
+        </main>
+        
+        <!-- Footer -->
+        <footer class="text-center mt-8 text-sm text-gray-500">
+            <p>مدعوم بواسطة Gemini API | تصميم وتطوير Gem CodeMaster 👨‍💻</p>
+        </footer>
+    </div>
+
+    <script>
+        // DOM element references
+        const apiKeyInput = document.getElementById('apiKey');
+        const enhanceButton = document.getElementById('enhanceButton');
+        const inputText = document.getElementById('inputText');
+        const outputDiv = document.getElementById('output');
+        const loader = document.getElementById('loader');
+        const notificationDiv = document.getElementById('notification');
+
+        // On page load, try to get API key from localStorage
+        window.addEventListener('load', () => {
+            const savedApiKey = localStorage.getItem('geminiApiKey');
+            if (savedApiKey) {
+                apiKeyInput.value = savedApiKey;
+                showNotification('تم تحميل مفتاح API المحفوظ بنجاح.', 'success');
+            }
+        });
+
+        // Save API key to localStorage when the input changes
+        apiKeyInput.addEventListener('input', () => {
+            const apiKey = apiKeyInput.value.trim();
+            if (apiKey) {
+                localStorage.setItem('geminiApiKey', apiKey);
+                showNotification('تم حفظ مفتاح API بنجاح!', 'success');
+            }
+        });
+
+        // Main function triggered on button click
+        enhanceButton.addEventListener('click', async () => {
+            const userText = inputText.value.trim();
+            const apiKey = apiKeyInput.value.trim();
+
+            if (!apiKey) {
+                outputDiv.innerHTML = `<p class="text-red-600 font-semibold">خطأ: الرجاء إدخال مفتاح Gemini API الخاص بك.</p>`;
+                return;
+            }
+            if (!userText) {
+                outputDiv.innerHTML = `<p class="text-red-600 font-semibold">خطأ: الرجاء إدخال نص لتحسينه.</p>`;
+                return;
+            }
+
+            // Show loader and hide previous results
+            loader.classList.remove('hidden');
+            outputDiv.classList.add('hidden');
+            enhanceButton.disabled = true;
+
+            // The detailed system prompt as requested
+            const systemPrompt = `You are an expert academic editor and lexicographer with a deep understanding of etymology and semantic nuance. Your primary task is to analyze the user-provided text and create a bespoke vocabulary enhancement map.
+
+            Process:
+            1. Scan the entire text to grasp its overall context, tone, and subject matter.
+            2. Identify 10-15 common, high-frequency, or simplistic words that could be elevated.
+            3. For each identified word, find a single, contextually appropriate synonym that is sophisticated, academic, and less common.
+            4. The synonym MUST preserve the original meaning precisely within its context. Avoid synonyms that alter the nuance.
+            
+            Output Constraints:
+            - You MUST return your findings as a single, perfectly valid JSON object.
+            - The JSON object's keys must be the original common words, converted to lowercase.
+            - The JSON object's values must be their corresponding academic synonyms, also in lowercase.
+            - Do NOT include any explanations, apologies, or introductory text outside of the JSON object itself.
+            
+            Example: For the input text "It is important to get good results to show the main idea," your output should be a JSON object like: {"important": "paramount", "get": "procure", "good": "meritorious", "show": "evince", "main": "principal"}`;
+
+            const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+
+            // Construct the payload for the API call
+            const payload = {
+                contents: [{ parts: [{ text: userText }] }],
+                systemInstruction: {
+                    parts: [{ text: systemPrompt }]
+                },
+                generationConfig: {
+                    responseMimeType: "application/json",
+                }
+            };
+            
+            try {
+                // Fetch data from Gemini API
+                const response = await fetch(API_URL, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                if (!response.ok) {
+                    const errorData = await response.json();
+                    throw new Error(errorData.error?.message || `HTTP error! status: ${response.status}`);
+                }
+
+                const result = await response.json();
+                const candidate = result.candidates?.[0];
+
+                if (candidate && candidate.content?.parts?.[0]?.text) {
+                    const jsonText = candidate.content.parts[0].text;
+                    const synonymMap = JSON.parse(jsonText);
+                    const enhancedHTML = enhanceText(userText, synonymMap);
+                    outputDiv.innerHTML = enhancedHTML;
+                } else {
+                    throw new Error("لم يتم العثور على محتوى في استجابة الـ API.");
+                }
+
+            } catch (error) {
+                console.error("API Error:", error);
+                outputDiv.innerHTML = `<p class="text-red-600 font-semibold">حدث خطأ أثناء الاتصال بالـ API: ${error.message}. تأكد من صحة مفتاح API وصلاحياته.</p>`;
+            } finally {
+                // Hide loader and show results
+                loader.classList.add('hidden');
+                outputDiv.classList.remove('hidden');
+                enhanceButton.disabled = false;
+            }
+        });
+
+        /**
+         * Replaces words in the text with their synonyms from the map and wraps them in a span.
+         * @param {string} text - The original user text.
+         * @param {object} synonymMap - The map of original_word: synonym.
+         * @returns {string} - The HTML string with highlighted synonyms.
+         */
+        function enhanceText(text, synonymMap) {
+            // Create a case-insensitive regex from the map keys.
+            // \b ensures we match whole words only.
+            const wordsToReplace = Object.keys(synonymMap);
+            if (wordsToReplace.length === 0) return text;
+
+            const regex = new RegExp(`\\b(${wordsToReplace.join('|')})\\b`, 'gi');
+
+            const enhanced = text.replace(regex, (matchedWord) => {
+                const lowerCaseWord = matchedWord.toLowerCase();
+                const synonym = synonymMap[lowerCaseWord];
+
+                // Preserve original capitalization
+                let finalSynonym = synonym;
+                if (matchedWord.charAt(0) === matchedWord.charAt(0).toUpperCase()) {
+                    finalSynonym = synonym.charAt(0).toUpperCase() + synonym.slice(1);
+                }
+                
+                return `<span class="highlight" title="الأصل: ${matchedWord}">${finalSynonym}</span>`;
+            });
+            
+            // Preserve line breaks by replacing newline characters with <br> tags
+            return enhanced.replace(/\n/g, '<br>');
+        }
+        
+        /**
+         * Shows a notification message.
+         * @param {string} message - The message to display.
+         * @param {'success'|'error'} type - The type of notification.
+         */
+        function showNotification(message, type = 'success') {
+            notificationDiv.textContent = message;
+            notificationDiv.className = `notification font-semibold mt-2 text-sm ${type === 'success' ? 'text-green-600' : 'text-red-600'}`;
+            notificationDiv.classList.add('show');
+            setTimeout(() => {
+                notificationDiv.classList.remove('show');
+            }, 3000);
+        }
+
+    </script>
+
+
+</body></html>
